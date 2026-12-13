@@ -33,9 +33,9 @@ So, I provide memcached with both libevent versions:
   > *Older versions `1.4.25. 1.4.33 1.4.35 1.4.36 1.4.39 1.5 1.5.1 1.5.2 1.5.3` are available under **tag memcache-1.5.3**...*
 
   - **x64**
-    - :white_check_mark:  **[1.6.46](https://github.com/memcached/memcached/releases/tag/1.6.46)**: libevent `2.1.13`  **_2026-11-29_**
+    - :white_check_mark:  **[1.6.47](https://github.com/memcached/memcached/releases/tag/1.6.47)**: libevent `2.1.13`  **_2026-12-14_**
       - *gcc `17.0.0` cygwin `3.7.0`*
-      - *openssl `3.5.9` zlib `1.4.0`*
+      - *openssl `3.5.10` zlib `1.4.0`*
     - :pause_button:**1.6.24**: libevent `2.0.22` _2024-02-29_ 
     
   - **x86**
